@@ -1,4 +1,19 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,1,PENDING,PENDING,Pending test execution
-T02,Missing or empty input,Flag missing input,PENDING,PENDING,Pending test execution
-T03,Constraint violation,Flag invalid non-binary input,PENDING,PENDING,Pending test execution
+T01,Original dataset test,0,0,PASS,Python simulation
+T02,Original dataset test,0,0,PASS,Python simulation
+T03,Original dataset test,0,0,PASS,Python simulation
+T04,Original dataset test,0,0,PASS,Python simulation
+T05,Original dataset test,0,0,PASS,Python simulation
+T06,Original dataset test,0,0,PASS,Python simulation
+T07,Original dataset test,0,0,PASS,Python simulation
+T08,Original dataset test,1,1,PASS,Python simulation
+T09,Original dataset test,0,0,PASS,Python simulation
+T10,Original dataset test,0,0,PASS,Python simulation
+T11,Original dataset test,0,0,PASS,Python simulation
+T12,Original dataset test,0,0,PASS,Python simulation
+T13,Original dataset test,0,0,PASS,Python simulation
+T14,Original dataset test,0,0,PASS,Python simulation
+T15,Original dataset test,0,0,PASS,Python simulation
+T16,Original dataset test,0,0,PASS,Python simulation
+MISSING01,Missing input test,REJECTED,Rejected missing input,PASS,Synthetic test
+INVALID01,Non-binary input test,REJECTED,Rejected invalid input,PASS,Synthetic test
