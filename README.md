@@ -1,6 +1,7 @@
 # Digital Controller – SWYNEX VLSI Design Internship
 
 ## 1. Project Overview
+
 This project is part of the SWYNEX VLSI Design Internship – Task 01: Specify Logic.
 
 The objective is to define and verify a simple digital controller using the supplied synthetic practice dataset.
@@ -19,7 +20,7 @@ The objective is to define and verify a simple digital controller using the supp
 
 The output is HIGH only when reset is LOW, enable is HIGH, and both inputs are HIGH.
 
-Boolean expression:
+**Boolean expression:**
 
 `Y = ~reset & enable & input_a & input_b`
 
@@ -52,21 +53,35 @@ Boolean expression:
 - The supplied dataset does not specify a clock signal.
 - Clocked or sequential behavior is not experimentally validated.
 
-## 6. Validation Plan
+## 6. Validation and Testing
 
-Three required validation categories:
+The digital controller was validated using a Python script (`validate_controller.py`).
 
-1. Normal input case.
-2. Missing or empty input case.
-3. Constraint violation case.
+Three validation categories were covered:
 
-Expected and observed results will be recorded in validation-results.csv after testing.
+1. Normal input cases using all 16 supplied dataset records.
+2. Missing or empty input validation.
+3. Constraint violation testing using a non-binary input.
+
+### Validation Summary
+
+| Test Category | Total | Passed | Failed |
+|---|---:|---:|---:|
+| Original dataset | 16 | 16 | 0 |
+| Missing input | 1 | 1 | 0 |
+| Invalid input | 1 | 1 | 0 |
+| **Total** | **18** | **18** | **0** |
+
+**Overall Result: 18/18 tests passed.**
+
+Detailed test results are available in `validation-results.csv`.
 
 ## 7. Tools Used
 
 - GitHub
 - CSV datasets
-- Python for validation
+- Python 3.15.3
+- Command Prompt
 
 ## 8. Limitations
 
@@ -74,12 +89,12 @@ Expected and observed results will be recorded in validation-results.csv after t
 - No physical hardware implementation is included.
 - The original dataset contains 16 synthetic records.
 - Clock behavior is not specified.
+- Sequential behavior has not been validated.
 
 ## 9. Conclusion
 
-The project defines a digital controller using reset, enable, and two input signals. Its logic is represented through a truth table and will be evaluated using validation cases.
+The digital controller was successfully specified and validated using the supplied practice dataset. Its Boolean logic and truth table were documented, and all 18 validation tests passed using Python simulation.
 
 **Internship:** SWYNEX VLSI Design Internship  
 **Task:** 01 – Specify Logic
-
 
