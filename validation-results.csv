@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,PENDING,PENDING,Pending test execution
+T02,Missing or empty input,Flag missing input,PENDING,PENDING,Pending test execution
+T03,Constraint violation,Flag invalid non-binary input,PENDING,PENDING,Pending test execution
